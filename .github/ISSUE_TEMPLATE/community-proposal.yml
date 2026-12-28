@@ -1,0 +1,29 @@
+name: Community proposal
+description: Suggest a useful improvement, project, experiment or community idea.
+title: "Proposal: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include sensitive data, private source, credentials or property requests. For property inquiries, email info@appliedai.solutions with the subject Nightfall property.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to improve?
+      description: Describe the goal or problem in plain language.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed approach
+      description: Explain your idea and link public examples if useful.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How would we know it works?
+      description: Suggest a concrete acceptance check.
+    validations:
+      required: false
