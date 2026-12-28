@@ -4,7 +4,7 @@
 
 Nightfall is a virtual gathering place for curious makers, developers, artists, business owners and independent teams. The idea is simple: build something worth sharing, meet people who can help make it better, and give it a place in the city.
 
-[Explore Nightfall](https://appliedai.solutions/hq/) · [Suggest a project or improvement](../../issues/new?template=community-proposal.yml) · [Request a Nightfall property](#nightfall-realty)
+[Explore Nightfall](https://appliedai.solutions/hq/) · [Suggest a project or improvement](https://github.com/Applied-AI-Solutions-hub/nightfall-community/issues/new?template=community-proposal.yml) · [Request a Nightfall property](#nightfall-realty)
 
 ## One community, three connected spaces
 
